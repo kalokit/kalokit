@@ -1,29 +1,33 @@
+English | [简体中文](./README.zh-CN.md)
+
 # KaloKit
 
-Focused, local-first web utilities, open-source micro-tools, and practical AI & engineering notes.
+An independent software studio building quiet, practical software for real everyday problems—across web apps, AI-assisted workflows, desktop utilities, and open-source micro-tools.
 
-- **Studio Website:** [kalokit.com](https://kalokit.com)
+- **Website:** [kalokit.com](https://kalokit.com)
 - **Contact:** `hello@kalokit.com` · `support@kalokit.com`
 
 ---
 
-## Live Web Tools
+## Live Software
 
 ### [PrintPack](https://kalokit.com/printpack)
-A 100% browser-local 300 DPI print packager for digital wall art creators.
+A 300 DPI print packager for digital wall art creators.
 
-- Resize, crop, or mat-frame one artwork into **5 standard print ratios** (`2:3`, `3:4`, `4:5`, `ISO A`, `11×14`) plus custom inch sizes.
-- Embeds true **300 DPI** print headers directly in your browser — **zero artwork uploads, works offline**.
-- Bundles an English **Print Size Guide PDF** and auto-splits ZIP packages under 20 MB.
-- Free for any 2 ratios at true 300 DPI (no account, no watermarks); optional one-time **\$19** Pro upgrade.
+PrintPack runs 100% locally in your browser so original artwork never leaves your device.
+
+- Turns one master artwork into **5 standard print ratios** (`2:3`, `3:4`, `4:5`, `ISO A`, `11×14`) plus custom inch sizes, with crop (`Fill`) or matte-border (`Fit`) modes.
+- Writes clean **300 DPI** binary resolution headers on-device—zero uploads, works offline.
+- Generates a ready-to-send English **Print Size Guide PDF** and keeps ZIP packages safely under 20 MB.
+- Free for any 2 ratios at full 300 DPI (no account, no watermarks); optional **$19 one-time** Pro upgrade.
 
 ---
 
-## What We Share Publicly on GitHub
+## What We Publish on GitHub
 
-1. **Open-Source Micro-Tools** — Focused TypeScript, Web Worker, and WebAssembly utilities shared under permissive licenses.
-2. **AI & Engineering Notes** — Firsthand model benchmarks, practical developer workflows, and browser-local media engineering deep dives.
-3. **Quiet Software Principles** — Local-first privacy, plain pricing, and interfaces that stay out of the way.
+1. **Engineering & AI Notes (`kalokit/notes`)** — Firsthand write-ups on image and file formats, practical AI workflows, model evaluations, and honest software architecture.
+2. **Open-Source Micro-Tools** — Small, focused utilities and libraries released under permissive licenses whenever a piece of our tooling is useful on its own.
+3. **How We Build** — Match the runtime to the problem (stay local when privacy and speed win; use cloud or AI compute only when it genuinely adds value) and match pricing to real costs (one-time purchases for zero-server tools, transparent non-expiring credits when ongoing compute is involved).
 
 ---
 
