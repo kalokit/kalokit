@@ -5,15 +5,15 @@
 一家独立软件工作室，专注面向真实日常问题打造安静、克制、好用的软件与工具——涵盖 Web 应用、AI 辅助工作流、桌面效率工具与开源微工具。
 
 - **官网：** [kalokit.com](https://kalokit.com)
-- **36 款本地工具箱：** [kalokit.com/tools](https://kalokit.com/tools)
+- **37 款本地工具箱：** [kalokit.com/tools](https://kalokit.com/tools)
 - **双语笔记与问答：** [kalokit/notes](https://github.com/kalokit/notes) · [Discussions 讨论区](https://github.com/kalokit/notes/discussions)
 - **联系邮箱：** `hello@kalokit.com` · `support@kalokit.com`
 
 ---
 
-## 工作室工具箱（`kalokit.com`）— 36 款本地工具
+## 工作室工具箱（`kalokit.com`）— 37 款本地工具
 
-按四大日常分区组织（`图片与印刷`、`PDF 与文档`、`安全与极客`、`媒体与数据`），并提供**免登录本地加密配置包**，方便你在不同设备间安心备份或迁移个人偏好与工作区数据。
+按四大日常分区组织（`图片与印刷`、`PDF 与文档`、`安全与极客`、`媒体与数据`），并提供**免登录本地加密配置包**，方便你在不同设备间安心备份或迁移个人偏好与工作区数据。仅需 **$19 一次性买断 KaloKit Pro**，即可在最多 3 台设备上离线解锁全站所有付费 Pro 工具（含 `PrintPack Pro`、`LedgerKit Pro` 及未来新品）。
 
 ### [PrintPack](https://kalokit.com/printpack)
 面向数字装饰画创作者的 300 DPI 打印打包工具——全程浏览器本地运行，原图绝不上传服务器。
@@ -21,7 +21,13 @@
 - 将单张原图批量整理为 **5 套主流相框比例**（`2:3`、`3:4`、`4:5`、`ISO A`、`11×14`）及自定义英寸尺寸，支持铺满裁切（`Fill`）与留白装裱（`Fit`）。
 - 在本地直接写入规范的 **300 DPI** 打印分辨率——零上传、断网可用。
 - 自动生成英文版 **Print Size Guide PDF**（买家打印尺寸指南），并将 ZIP 体积稳妥控制在 20 MB 以内。
-- 免费版支持任意 2 套比例的真 300 DPI 导出（免注册、无水印）；Pro 版采用 **$19 一次性买断**。
+- 免费版支持任意 2 套比例的真 300 DPI 导出（免注册、无水印）；由 **$19 一次性买断全站 KaloKit Pro** 解锁全部高级能力。
+
+### [LedgerKit](https://kalokit.com/ledgerkit)
+面向自由职业者与一人 LLC 的轻量本地记账与报税整理台——告别高价臃肿的记账软件月租，账本数据始终留在自己电脑里。
+
+- 本地导入 **QuickBooks / Stripe / 银行 CSV**，一键同步 **InvoiceKit** 历史发票，自动追踪逾期应收并提供三档催款邮件模板，支持个人卡垫付（Owner Contribution）标记。
+- 免费版支持最多 25 条完整本地账目；**$19 一次性买断全站 KaloKit Pro** 解锁无限条数与一键本地导出 4 文件 **CPA 报税 ZIP**（英文损益 PDF + Schedule C / 全量流水 / 逾期应收 CSV）。
 
 ### [InvoiceKit](https://kalokit.com/invoice)
 面向自由职业者与一人公司的轻量本地开票工具——省去臃肿高价的财务月费订阅，安静快速地生成干净专业的英文账单 PDF。
