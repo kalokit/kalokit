@@ -5,18 +5,21 @@ English | [简体中文](./README.zh-CN.md)
 An independent software studio building quiet, practical software for real everyday problems—across web apps, AI-assisted workflows, desktop utilities, and open-source micro-tools.
 
 - **Website:** [kalokit.com](https://kalokit.com)
+- **All 36 Tools:** [kalokit.com/tools](https://kalokit.com/tools)
 - **Notes & Q&A:** [kalokit/notes](https://github.com/kalokit/notes) · [Discussions](https://github.com/kalokit/notes/discussions)
 - **Contact:** `hello@kalokit.com` · `support@kalokit.com`
 
 ---
 
-## Studio Products (`kalokit.com`)
+## Studio Toolbox (`kalokit.com`) — 36 Local-First Tools
+
+Organized into four everyday areas (`Image & Print`, `PDF & Docs`, `Security & Dev`, and `Media & Data`)—plus **account-free encrypted local workspace bundles** so you can back up or move your own settings and tool data between devices without creating an account.
 
 ### [PrintPack](https://kalokit.com/printpack)
 A 300 DPI print packager for digital wall art creators—100% browser-local so original artwork never leaves your device.
 
 - Turns one master artwork into **5 standard print ratios** (`2:3`, `3:4`, `4:5`, `ISO A`, `11×14`) plus custom inch sizes, with crop (`Fill`) or matte-border (`Fit`) modes.
-- Writes clean **300 DPI** binary resolution headers on-device—zero uploads, works offline.
+- Saves clean **300 DPI** print resolution directly on-device—zero uploads, works offline.
 - Generates a ready-to-send English **Print Size Guide PDF** and keeps ZIP packages safely under 20 MB.
 - Free for any 2 ratios at full 300 DPI (no account, no watermarks); optional **$19 one-time** Pro upgrade.
 
@@ -25,6 +28,17 @@ A quiet, local-first invoicing utility for freelancers and solo businesses who w
 
 - Drafts itemized invoices, tax/discount calculations, multi-currency totals, and clean printable PDFs right in the browser.
 - Keeps client details and billing history on your device with no forced account wall or recurring subscription lock-in.
+
+### [CipherDrop](https://kalokit.com/drop)
+Zero-knowledge encrypted text and note sharing for Wi-Fi passwords, temporary tokens, or private snippets.
+
+- Encrypts your note locally before sending—only a 6-character claim code (plus an optional extra passphrase) opens it.
+- Supports configurable expiration (`5 min` to `1 hour`) and burn-after-read deletion right after the first claim.
+
+### More Everyday Highlights
+- **PicMark:** Annotate screenshots with crisp arrows, highlight boxes, and clean callouts on-device.
+- **PDFSign:** Sign and place crisp signatures onto PDF documents without uploading them to third-party servers.
+- **ScreenRec:** Capture quick screen walkthroughs right inside the browser with local export.
 
 ---
 
@@ -40,7 +54,7 @@ Bilingual (English + Simplified Chinese) engineering write-ups, print-sizing ref
 
 ## How We Build
 
-- **Match the runtime to the problem:** Stay local when privacy, speed, and zero-server reliability win; use cloud or AI compute only when it genuinely adds value.
+- **Match the runtime to the problem:** Stay local when privacy, speed, and zero-server reliability win; use minimal cloud relay only when cross-device handoff or AI compute genuinely adds value.
 - **Match pricing to real costs:** One-time purchases for zero-server local tools, transparent non-expiring credits when ongoing cloud or AI compute is involved.
 
 ---
